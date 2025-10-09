@@ -1,0 +1,1 @@
+# Ansible managed\n\nserver {\n    listen 80;\n    server_name {{ site.server_name }};\n    root {{ site.root }};\n    index {{ site.index }};\n\n    location / {\n        try_files $uri $uri/ =404;\n    }\n}

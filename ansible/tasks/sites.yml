@@ -1,0 +1,1 @@
+# Ansible managed\n\n- name: Configure sites\n  template:\n    src: templates/site.conf.j2\n    dest: /etc/nginx/sites-available/site.conf\n  notify: restart nginx\n\n- name: Enable sites\n  file:\n    src: /etc/nginx/sites-available/site.conf\n    dest: /etc/nginx/sites-enabled/site.conf\n    state: link\n  notify: restart nginx

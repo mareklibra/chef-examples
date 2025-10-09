@@ -1,0 +1,1 @@
+# Ansible managed\n\n- name: Configure ssl\n  template:\n    src: templates/ssl.conf.j2\n    dest: /etc/nginx/conf.d/ssl.conf\n  notify: restart nginx
